@@ -1,18 +1,17 @@
 cv:
   name: Samit Shahnawaz Miftah
-  label: Research Assistant
+  label: PhD Researcher, Rensselaer Polytechnic Institute
   email: miftas@rpi.edu
   location: Troy, NY
+  website: https://ssmiftah.github.io
   image: ""
-  summary: Samit Shahnawaz Miftah is a PhD researcher in Computer and Systems Engineering at Rensselaer Polytechnic Institute, specializing in hardware security, formal verification, and AI-driven design automation. With 10 peer-reviewed publications across top venues including IEEE MICRO, ACM/IEEE DAC, and IEEE TCAD, his work advances automated and intelligent methodologies for securing next-generation hardware systems. He is also a two-time top finisher at Hack@DAC — the world's premier hardware security competition — and a CSAW AI Hardware Attack Challenge awardee.
+  summary: Samit Shahnawaz Miftah is a PhD researcher in Computer and Systems Engineering at Rensselaer Polytechnic Institute (advisor Prof. Kanad Basu), working across hardware security, verification and computer architecture. The work builds automated pre-silicon tools that find, localize and repair security bugs in RTL and SoC designs, including fuzzers, LLM-based SystemVerilog assertion generators and RTL repair engines, and extends to AI-hardware accelerator design and chiplet-system scheduling. First author at ICLR, MICRO, DAC, HOST, IEEE TCAD and GLSVLSI (6 first-author papers). SymbFuzz found 14 new processor bugs, including an OpenTitan vulnerability reported in CWE 2025; SpecGuard (ICLR 2027) catches 66% of injected bugs versus 11.7% for frontier LLMs; RONDO answers an input 2.9× faster than an RTX 5090. 2nd place at Hack@DAC 2025, 3rd at Hack@DAC 2024, and a CSAW AI Hardware Attack Challenge awardee.
 
   social_networks:
-    # - network: X
-    #   username: AlbertEinstein
     - network: GitHub
-      username: example
+      username: ssmiftah
     - network: LinkedIn
-      username: example
+      username: samit-miftah-61b836120
 
   address:
     street: 110 8th Street
@@ -26,159 +25,227 @@ cv:
       - institution: Rensselaer Polytechnic Institute
         location: Troy, NY
         url: https://www.rpi.edu/
-        area: Electrical, Computer, and Systems Engineering
+        area: Computer and Systems Engineering
         studyType: PhD in Computer and Systems Engineering
-        start_date: 2025
+        start_date: 2025-08
+        end_date: 2027-12
+        highlights:
+          - "Advisor: Prof. Kanad Basu (lab transferred from UT Dallas)"
+          - "Expected graduation: December 2027"
 
-      - institution: University of Texas at Dallas
+      - institution: The University of Texas at Dallas
         location: Richardson, TX
         url: https://www.utdallas.edu/
-        area: Electrical, and Computer Engineering
-        studyType: PhD in Computer Engineering
-        start_date: 2022
-        end_date: 2025
+        area: Computer Engineering
+        studyType: PhD studies in Computer Engineering (transferred to RPI)
+        start_date: 2022-08
+        end_date: 2025-07
+        highlights:
+          - "GPA: 3.89/4.00"
 
       - institution: Bangladesh University of Engineering and Technology
         location: Dhaka, Bangladesh
         url: https://www.buet.ac.bd/
         area: Electrical and Electronic Engineering
         studyType: BSc in Electrical and Electronic Engineering
-        start_date: 2015
-        end_date: 2019
-        score: ""
-      #   courses: "Theory of Relativity"
-      #   highlights:
-      #     - Description 1.
-      #     - Description 2.
+        start_date: 2015-02
+        end_date: 2019-04
 
-      # - institution: Eidgenössische Technische Hochschule
-      #   location: Zurich, Switzerland
-      #   area: Physics
-      #   studyType: Federal teaching diploma
-      #   start_date: 1896
-      #   end_date: 1900
-      #   highlights:
-      #     - Description 1.
-      #     - Description 2.
+    Experience:
+      - company: Rensselaer Polytechnic Institute
+        position: Graduate Research Assistant
+        location: Troy, NY
+        start_date: 2025-08
+        highlights:
+          - "Lead a pre-silicon hardware security line of work spanning vulnerability detection (fuzzing, symbolic execution, security assertions), bug localization, automated RTL repair and reset-domain security validation."
+          - "Design FPGA (Kintex-7) and ASIC (ASAP7 7 nm) accelerators for interpretable neural networks, from algorithm rewrite through RTL, synthesis and place-and-route."
+          - "Research joint kernel scheduling and data placement for DNN inference on chiplet-based GPUs using MGPUSim; extending it to thermal-aware scheduling on wafer-scale chiplet systems."
+          - "Build LLM-driven verification tools (assertion generation, agentic RTL repair) evaluated on 83+ open designs and industrial-scale NVDLA and Coral NPU hierarchies."
+          - "Mentor junior graduate students, including the CHoRD project accepted at NeurIPS 2026."
 
-    # Experience:
-    #   - company: Institute for Advanced Study, Princeton University
-    #     position: Professor of Theoretical Physics
-    #     location: Princeton University, NJ
-    #     start_date: 1933
-    #     end_date: 1955
-    #     summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
-    #     highlights:
-    #       - Relativity
-    #       - Description 2.
-
-    #   - company: California Institute of Technology
-    #     position: Visiting Professor
-    #     location: Pasadena, California, US
-    #     start_date: 1933
-    #     end_date: 1933
-    #     highlights:
-    #       - Description 1.
-    #       - Description 2.
-
-    #   - company: Kaiser Wilhelm Institute for Physics
-    #     position: Director
-    #     location: Berlin, Germany
-    #     start_date: 1917
-    #     end_date: 1933
-
-    #   - company: Karl-Ferdinand University
-    #     position: Professor of Theoretical Physics
-    #     location: Prague, Czechoslovakia
-    #     start_date: 1911
-    #     end_date: 1917
-
-    #   - company: University of Zurich
-    #     position: Associate Professor of Theoretical Physics
-    #     location: Zurich, Switzerland
-    #     start_date: 1909
-    #     end_date: 1911
-
-    # Volunteer:
-    #   - company: People's Climate March
-    #     position: Lead Organizer
-    #     location: Zurich, Switzerland
-    #     start_date: 2014-04-01
-    #     end_date: 2015-07-01
-    #     summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
-    #     highlights:
-    #       - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-    #       - "Men of the year 2014 by Time magazine"
+      - company: The University of Texas at Dallas
+        position: Graduate Research Assistant
+        location: Richardson, TX
+        start_date: 2022-08
+        end_date: 2025-07
+        highlights:
+          - "Evaluated security verification tools on real-world open-source hardware, including OpenTitan (Ibex and its NoC), CVA6, Rocket Core, mor1kx and Hack@DAC SoCs, and on custom multi-reset-domain automotive and mobile SoCs."
+          - "Collaborated with Intel researchers on LLM-based assertion generation: secure assertion generation (VTS 2025) and a SystemVerilog assertion dataset (ACM TODAES 2025)."
+          - "Hunted SoC security bugs under time pressure on competition teams at Hack@DAC and the CSAW AI Hardware Attack Challenge."
 
     Awards:
-      - title: Second Prize, Hack@DAC 2025
-        authors:
-          - "Hack@DAC 2025"
+      - title: Second Place, Hack@DAC 2025
         date: 2025-06-01
-        awarder: Hack@DAC 2025
+        awarder: Hack@DAC 2025, IEEE/ACM Design Automation Conference
         url: https://hackthesilicon.com/dac25/
-        summary: Awarded for achieving second place in the Hack@DAC 2025 hardware security competition, demonstrating exceptional skills in finding and exploiting vulnerabilities in hardware systems.
+        summary: Second place in the Hack@DAC 2025 SoC security bug-hunting competition at IEEE/ACM DAC.
 
-      - title: Third Prize, CSAW AI Hardware Attack Challenge 2025
-        authors:
-          - "CSAW AI Hardware Attack Challenge 2025"
+      - title: Third Place, CSAW AI Hardware Attack Challenge 2025
         date: 2025-06-01
-        awarder: CSAW AI Hardware Attack Challenge 2025
+        awarder: CSAW AI Hardware Attack Challenge 2025 (NYU Tandon)
         url: https://www.csaw.io/ai-hardware-attack-challenge
-        summary: Awarded for achieving third place in the CSAW AI Hardware Attack Challenge 2025, demonstrating exceptional skills in finding and exploiting vulnerabilities in hardware systems.
+        summary: Third place in the AI Hardware Attack Challenge at Cyber Security Awareness Week (CSAW), NYU Tandon.
 
-      - title: Third Prize, Hack@DAC 2024
-        authors:
-          - "Hack@DAC 2024"
+      - title: Third Place, Hack@DAC 2024
         date: 2024-06-01
-        awarder: Hack@DAC 2024
+        awarder: Hack@DAC 2024, IEEE/ACM Design Automation Conference
         url: https://hackthesilicon.com/dac24/
-        summary: Awarded for achieving third place in the Hack@DAC 2024 hardware security competition, demonstrating exceptional skills in finding and exploiting vulnerabilities in hardware systems.
+        summary: Third place in the Hack@DAC 2024 SoC security bug-hunting competition at IEEE/ACM DAC.
 
-      # - title: Max Planck Medal
-      #   authors:
-      #     - "German Physical Society"
-      #   date: 2029
-      #   awarder: German Physical Society
-      #   summary: Awarded for outstanding scientific achievement
+      - title: Finalist, CSAW AI Hardware Attack Challenge 2023 and 2022
+        date: 2023-11-01
+        awarder: CSAW AI Hardware Attack Challenge (NYU Tandon)
+        url: https://www.csaw.io/ai-hardware-attack-challenge
+        summary: Finalist in the AI Hardware Attack Challenge at Cyber Security Awareness Week (CSAW), NYU Tandon, in 2023 and 2022.
 
     Publications:
+      - title: "SpecGuard: What Should LLMs See to Generate Assertions That Catch RTL Bugs?"
+        authors:
+          - S. S. Miftah, H. Liu, A. Srivastava, D. Jain, S. Kundu, S. Kundu, A. Raha, D. Mathaikutty, and K. Basu
+        publisher: International Conference on Learning Representations (ICLR)
+        releaseDate: 2027
+        summary: An assertion generator that shows the LLM only design structure that bugs cannot change; a local 14.8B model catches up to 66% of injected bugs versus 11.7% for the best frontier model.
+
+      - title: "CHoRD: Coordinating Scheduling and Data Placement for Efficient Deep Neural Network Inference on Chiplet-Based GPUs"
+        authors:
+          - H. Liu, S. S. Miftah, D. Jain, D. Fiumara, P. Bose, S. K. Mandal, and K. Basu
+        publisher: Advances in Neural Information Processing Systems (NeurIPS)
+        releaseDate: 2026
+        summary: A compiler-assisted, profile-guided framework that co-optimizes kernel scheduling and data placement on chiplet GPUs, achieving a 2.94× geo-mean speedup over round-robin scheduling.
+
+      - title: "PoSyn: Secure Power Side-Channel Aware Synthesis"
+        authors:
+          - A. Srivastava, S. S. Miftah, H. Kim, D. Pal, and K. Basu
+        publisher: IEEE Transactions on Very Large Scale Integration (VLSI) Systems (TVLSI)
+        releaseDate: 2026
+        url: https://doi.org/10.1109/TVLSI.2026.3662289
+        summary: Logic synthesis that accounts for power side-channel leakage.
+
       - title: "SymbFuzz: Symbolic Execution Guided Hardware Fuzzing"
         authors:
-          - Samit Shahnawaz Miftah, Amisha Srivastava, Hyunmin Kim, Shiyi Wei, and Kanad Basu
-        publisher: IEEE/ACM International Symposium on Microarchitecture
+          - S. S. Miftah, A. Srivastava, H. Kim, S. Wei, and K. Basu
+        publisher: 58th IEEE/ACM International Symposium on Microarchitecture (MICRO)
         releaseDate: 2025
         url: https://doi.org/10.1145/3725843.3756131
-        summary: This paper presents SymbFuzz, a novel hardware fuzzing approach that leverages symbolic execution to improve the efficiency and effectiveness of vulnerability detection in hardware systems.
+        summary: The first hardware fuzzer built on industry-standard UVM; symbolic execution steers coverage-guided fuzzing into deep processor states, finding 14 new bugs.
 
       - title: "InterConFuzz: A Fuzzing-based Comprehensive NoC Verification Framework"
         authors:
-          - Samit Shahnawaz Miftah, Hyunmin Kim, and Kanad Basu
-        publisher: ACM/IEEE Design Automation Conference (DAC)
+          - S. S. Miftah, H. Kim, and K. Basu
+        publisher: 62nd ACM/IEEE Design Automation Conference (DAC)
         releaseDate: 2025
         url: https://doi.org/10.1109/DAC63849.2025.11133216
-        summary: This paper presents InterConFuzz, a novel fuzzing-based framework for comprehensive Network-on-Chip (NoC) verification, leveraging symbolic execution to enhance coverage and detection of security vulnerabilities.
+        summary: A UVM-based hybrid fuzzer that uses symbolic execution to verify network-on-chip interconnects; found five security flaws in the OpenTitan SoC NoC.
 
       - title: "Enhancing Large Language Models for Hardware Verification: A Novel SystemVerilog Assertion Dataset"
         authors:
-          - Anand Menon, Samit Miftah, Shamik Kundu, and Souvik Kundu, Amisha Srivastava, Arnab Raha, Gaberiel Sonnenschien, Suvadeep Banerjee, Deepak Mathaikutty, Kanad Basu
+          - A. Menon, S. S. Miftah, S. Kundu, S. Kundu, A. Srivastava, A. Raha, G. Sonnenschein, S. Banerjee, D. Mathaikutty, and K. Basu
         publisher: ACM Transactions on Design Automation of Electronic Systems (TODAES)
-        releaseDate: 2024
+        releaseDate: 2025
         url: https://doi.org/10.1145/3764934
-        summary: This paper presents a novel approach to enhancing Large Language Models for hardware verification by introducing a comprehensive SystemVerilog assertion dataset.
+        summary: A SystemVerilog assertion dataset for improving LLM-based hardware verification.
+
+      - title: "OpenAssert: Towards Secure Assertion Generation using Large Language Models"
+        authors:
+          - A. Menon, S. S. Miftah, S. Kundu, S. Kundu, A. Raha, S. Banerjee, D. Mathaikutty, and K. Basu
+        publisher: 43rd IEEE VLSI Test Symposium (VTS)
+        releaseDate: 2025
+        url: https://doi.org/10.1109/VTS65138.2025.11022798
+        summary: Secure assertion generation using large language models.
+
+      - title: "System-on-Chip Information Flow Validation Under Asynchronous Resets"
+        authors:
+          - S. S. Miftah, K. Raj, X. Meng, S. Ray, and K. Basu
+        publisher: IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD), vol. 43, no. 9, pp. 2825–2838
+        releaseDate: 2024
+        url: https://doi.org/10.1109/TCAD.2024.3376596
+        summary: SoCCAR finds security violations caused by asynchronous resets and reset-domain crossings, which formal tools miss.
+
+      - title: "RTL-Spec: RTL Spectrum Analysis for Security Bug Localization"
+        authors:
+          - S. S. Miftah, S. Kundu, A. Mordahl, S. Wei, and K. Basu
+        publisher: IEEE International Symposium on Hardware Oriented Security and Trust (HOST)
+        releaseDate: 2024
+        url: https://doi.org/10.1109/HOST55342.2024.10545408
+        summary: The first RTL-level security vulnerability localization framework; localized all 14 Hack@DAC 2018 vulnerabilities.
+
+      - title: "Assert-O: Context-based Assertion Optimization using LLMs"
+        authors:
+          - S. S. Miftah, A. Srivastava, H. Kim, and K. Basu
+        publisher: Great Lakes Symposium on VLSI (GLSVLSI)
+        releaseDate: 2024
+        url: https://doi.org/10.1145/3649476.3660378
+        summary: Context-based optimization of SystemVerilog assertions using LLMs.
+
+    Projects:
+      - name: "SpecGuard: LLM Assertion Generation That Catches RTL Bugs (First Author, ICLR 2027)"
+        summary: An assertion generator that shows the LLM only design structure bugs cannot change, asks one question per enumerated case, and derives temporal form and scope deterministically.
+        highlights:
+          - "Challenge: LLM-written SystemVerilog Assertions restate the RTL and absorb its bugs; six frontier models catch only 5.1–11.7% of injected bugs."
+          - "Result: a local int4 14.8B model catches up to 66% of bugs on the 83-design AssertLLM2 benchmark (vs. 11.7%) and up to 51% on hierarchical NVDLA/Coral NPU designs (vs. 14% prior state of the art)."
+
+      - name: "SymbFuzz: Symbolic-Execution-Guided Hardware Fuzzing (First Author, MICRO 2025)"
+        summary: The first hardware fuzzer built on industry-standard UVM; uses symbolic execution to steer coverage-guided fuzzing into deep, hard-to-reach processor states.
+        highlights:
+          - "Result: on OpenTitan (Ibex), CVA6, Rocket Core and mor1kx, found every bug prior fuzzers found plus 14 new ones, including an OpenTitan vulnerability reported in CWE 2025."
+          - "Up to 6.8× faster convergence than UVM random testing and 20,000+ more functional coverage points than state-of-the-art fuzzers."
+
+      - name: "RONDO: Interleaved Datapaths for Division-Bearing Neural Recurrences (First Author, Under Review)"
+        summary: A datapath that evaluates the serial recurrences of continued-fraction networks and Chebyshev KANs with multiply-adds and at most one division, interleaving independent recurrences and their coefficient accumulations on shared pipelined units without forwarding logic.
+        highlights:
+          - "Challenge: these networks cut parameter counts, but their serial second-order recurrences cost a flagship GPU 6.3 µs per input and reach peak efficiency only at batches of thousands."
+          - "Result: on a Kintex-7 FPGA and ASAP7 7 nm post-route layouts, answers one input 2.9× faster than the fastest RTX 5090 kernel, uses 8.9× less energy per CoFrNet output (2.5× per KAN output), needs 5.2× fewer cycles than the Ara vector processor, and keeps 99.5% of ideal throughput from 1 to 32 datapath copies."
+
+      - name: "FlowFixer: Flow-Analysis-Routed RTL Repair (First Author, Under Review)"
+        summary: Flow analysis localizes and classifies each bug, then routes it to syntax-tree templates, a class-bounded search or a local 14B LLM given only the analyzed context.
+        highlights:
+          - "Result: correctly fixes 118% more CirFix defects than the best existing tool and 12% more on the MEIC and UVLLM error sets, and repairs security bugs that testbenches miss."
+
+      - name: "SoCCAR: SoC Security Validation Under Asynchronous Resets (First Author, IEEE TCAD 2024)"
+        summary: Finds security violations caused by asynchronous resets and reset-domain crossings, which formal tools miss because they assume resets never fire at runtime; extracts control-flow paths from reset to property and runs symbolic execution only on those paths, avoiding state-space explosion.
+        highlights:
+          - "Result: in a red-team/blue-team evaluation on six automotive and mobile SoC variants, detected and traced to their source all six injected violations, each in under one second; Cadence JasperGold detected none of the four asynchronous-reset violations."
+
+      - name: "InterconFuzz: Fuzzing-Based NoC Security Verification (First Author, DAC 2025)"
+        summary: A UVM-based hybrid fuzzer that uses symbolic execution to verify network-on-chip interconnects for security and functional correctness.
+        highlights:
+          - "Result: found five security flaws in the OpenTitan SoC NoC, three more than existing techniques, with 24.4% less memory and 29.5% less computation at comparable functional coverage."
+
+      - name: "RTL-Spec: Spectrum-Based Security Bug Localization (First Author, HOST 2024)"
+        summary: The first RTL-level security vulnerability localization framework; correlates simulation input patterns with RTL statements and ranks the lines most likely to hold a security bug.
+        highlights:
+          - "Result: identified the origin of all 14 vulnerabilities in the Hack@DAC 2018 SoC, with 100% precision in 10 of the 14 cases."
+
+      - name: "CHoRD: Joint Scheduling and Data Placement for Chiplet GPUs (Second Author, NeurIPS 2026)"
+        summary: Mentored the lead student on a compiler-assisted, profile-guided framework that co-optimizes kernel scheduling and data placement to cut inter-chiplet NUMA traffic.
+        highlights:
+          - "Result: 2.94× geo-mean speedup over round-robin and 1.66× over placement-only across 9 CNN and transformer workloads on a 4-chiplet system, with gains growing at 8 chiplets; 1.41× on a 4× AMD MI210 multi-GPU prototype."
+          - "Ongoing (lead): thermal-aware workload mapping for wafer-scale chiplet systems using runtime thermal statistics."
 
     Skills:
+      - name: Hardware Security
+        icon: fa-solid fa-shield-halved
+        keywords: "SoC threat modeling, CWE-based vulnerability analysis, security bug localization and repair, reset-domain crossing (RDC) analysis, information-flow validation, power side-channel analysis, security assertions"
+
+      - name: Verification
+        icon: fa-solid fa-circle-check
+        keywords: "Hardware fuzzing, symbolic execution, UVM, SystemVerilog Assertions, formal verification (Cadence JasperGold, SymbiYosys, Microsoft Z3), simulation (Xcelium, VCS), SpyGlass Lint"
+
+      - name: Architecture & Modeling
+        icon: fa-solid fa-microchip
+        keywords: "Chiplet/multi-GPU systems, DNN inference scheduling, MGPUSim (Akita), gem5, LLVM-based compiler passes"
+
+      - name: Design & Implementation
+        icon: fa-solid fa-toolbox
+        keywords: "Verilog/SystemVerilog, Chisel, Chipyard, Vitis HLS, Vivado, Kintex-7 FPGA; Cadence Genus, Innovus; Synopsys Design Vision; ASAP7 7 nm flow"
+
+      - name: AI for EDA & Security
+        icon: fa-solid fa-robot
+        keywords: "LLM agents (ReAct, LangChain), LLM-based assertion generation and RTL repair, information-constrained generation, quantized local LLM deployment"
+
       - name: Programming Languages
         icon: fa-solid fa-code
-        keywords: "Python, C/C++, TCL, SystemVerilog, Verilog, Chisel, VHDL"
-
-      - name: Tools
-        icon: fa-solid fa-toolbox
-        keywords: "<b>Xilinx</b> - Vivado, Vitis HLS; <b>Cadence</b> - Virtuoso, Genus, Innovas, Xcelium, JasperGold; <b>Synopsys</b> - VCS, Design vision, Spyglass Lint; <b>SymbiYosys</b>, <b>SMT-solver</b> (Microsoft z3-Solver)"
-
-      - name: Frameworks
-        icon: fa-solid fa-toolbox
-        keywords: "Universal Verification Methodology (UVM), Chipyard, Gem5, Linux, Git, LLM models (LangChain); Xilinx FPGA Boards, Raspberry Pi, Arduino"
+        keywords: "Verilog/SystemVerilog, Chisel, Python, C/C++, Scala, TCL; working knowledge of VHDL; Linux, Git"
 
     Languages:
       - name: Bengali
@@ -188,9 +255,9 @@ cv:
         summary: "Fluent"
 
     Interests:
-      - name: Computer Architecture and Hardware Security
+      - name: Research Interests
         icon: fa-solid fa-tag
-        keywords: "Hardware Security, Hardware Verification, Computer Architecture, VLSI Design, Hardware Fuzzing, Formal Verification, AI-driven Design Automation"
+        keywords: "Hardware Security, Hardware Verification, Computer Architecture, AI-Hardware Accelerators, Chiplet Systems, Hardware Fuzzing, Formal Verification, AI-driven Design Automation"
 
     # Certificates:
     #   - name: Machine Learning
@@ -198,45 +265,7 @@ cv:
     #     issuer: Stanford University
     #     icon: fa-solid fa-location-dot
 
-    #   - name: Quantum Computing
-    #     date: 2018-01-01
-    #     issuer: Stanford University
-    #     icon: fa-solid fa-tag
-
-    #   - name: Quantum Information
-    #     date: 2018-01-01
-    #     issuer: Stanford University
-    #     icon: fa-solid fa-envelope
-
-    Projects:
-      - name: "SpecGuard: Token-Efficient LLM-Based SVA Generation"
-        summary: This project explores the application of Large Language Model agents for generating SystemVerilog assertions, aiming to improve the efficiency and effectiveness of hardware verification processes.
-        highlights:
-          - "Challenge: LLM-based SVA generation collapses on large RTL due to token exhaustion, unstructured context, and frequent syntactic/semantic errors in generated assertions."
-          - "Developed SpecGuard – distills RTL into AST skeletons and facts cards so the model's budget goes to assertion formulation, not design comprehension; achieves up to 987× higher functional coverage and 97% lower tokens-per-covered-event vs. state-of-the-art on 11 NVDLA/Coral NPU designs."
-
-        # start_date: 2018-01-01
-        # end_date: 2018-01-01
-      - name: "FlowFixer: Control-Flow-Based Automatic RTL Program Repair"
-        summary: This project focuses on developing techniques for automatic program repair, leveraging generative AI and formal methods to identify and fix bugs in software systems.
-        highlights:
-          - "Challenge: Hardware repair remains manual despite verification tools – localization heuristics misfire, rule-based tools cannot generalize, and naive LLM repair hallucinates without CFG-level context."
-          - "Developed FlowFixer – CFG/AST-driven bifurcated repair engine routes structural bugs to deterministic templates and complex flaws to a ReAct LLM agent; multi-tiered validation funnel with QoR scoring selects the minimal-area patch. Repairs 33% more bugs than RTL-Repair and 60% more than CirFix across 32 benchmarks."
-        # start_date: 2018-01-01
-        # end_date: 2018-01-01
-      - name: "CHoRD: Joint Scheduling and Data Placement for Chiplet-Based GPUs"
-        summary: This project investigates the optimization of scheduling and data placement in chiplet-based GPU architectures, aiming to enhance the performance of deep neural network inference by reducing inter-chiplet NUMA traffic.
-        highlights:
-          - "Challenge: Existing chiplet-GPU approaches optimize scheduling or placement independently, causing sustained inter-chiplet NUMA traffic that degrades DNN inference performance."
-          - "Mentoring a graduate student developing CHoRD – a compiler-assisted, profile-guided framework for joint kernel scheduling and data placement; achieves 2.94× geo-mean speedup over round-robin and 1.66× over placement-only baseline across 9 CNN/transformer workloads."
-        # start_date: 2018-01-01
-        # end_date: 2018-01-01
-
     # References:
     #   - name: Professor John Doe
     #     icon: fa-solid fa-laptop
-    #     reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
-
-    #   - name: Professor Jane Smith
-    #     icon: fa-solid fa-thumbtack
-    #     reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+    #     reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
